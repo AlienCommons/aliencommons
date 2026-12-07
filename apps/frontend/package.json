@@ -22,18 +22,18 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/icon": "^2.6.3",
+    "@nuxt/icon": "^2.6.4",
     "@pinia/nuxt": "^1.0.3",
     "alienmark": "workspace:*",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "openapi-fetch": "^0.17.0",
     "pinia": "^4.1.0",
-    "vue": "^3.5.46",
-    "vue-router": "^5.5.3"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@nuxtjs/i18n": "^10.7.0",
-    "@playwright/test": "1.65.1",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/vite": "^4.3.5",
     "openapi-typescript": "^7.13.0",
     "tailwindcss": "^4.3.5"
